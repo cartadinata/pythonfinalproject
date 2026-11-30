@@ -2,15 +2,15 @@
 
 #### Your name
 
-TODO
+Christopher Artadinata
 
 #### Your section leader's name
 
-TODO
+Christopher Artadinata
 
 #### Project title
 
-TODO
+To Solve or Not to Solve Sudoku?
 
 ***
 
@@ -18,12 +18,12 @@ Short answers for the below questions suffice. If you want to alter your plan fo
 
 #### What have you done for your project so far?
 
-TODO
+I have established the functions for my program and I'm almost finished the code for testing the Project Euler Problem 96.
 
 #### What have you not done for your project yet?
 
-TODO
+I need to test it and tweak some of the code to make sure it works.
 
 #### What problems, if any, have you encountered?
 
-TODO
+I ran into some issues with reading text files and I had to troubleshoot some methods but I was able to fix the issue; I accidentally copied the code into another folder so I opened the wrong python file.
