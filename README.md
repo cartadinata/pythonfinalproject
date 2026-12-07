@@ -1,0 +1,1 @@
+This is a Final Project Assignment for an Introduction to Programming in Python Class, where the focus of the project was on a Sudoku Solver that solves Project Euler's Problem 96. Download it as a zip file and extract it to fully view contents in a safe manner.
